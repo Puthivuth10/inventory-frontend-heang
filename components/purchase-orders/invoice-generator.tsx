@@ -100,7 +100,7 @@ export function InvoiceGenerator({ invoice, onClose }: InvoiceGeneratorProps) {
     try {
       const token = localStorage.getItem('token')
       const response = await fetch(
-        `https://vuthserver.tailf87741.ts.net/api/invoices/${invoice.invoiceId}/generate_khqr/`,
+        `https://heanghomelab.taila69fe5.ts.net/api/invoices/${invoice.invoiceId}/generate_khqr/`,
         {
           method: 'POST',
           headers: {
@@ -127,7 +127,7 @@ export function InvoiceGenerator({ invoice, onClose }: InvoiceGeneratorProps) {
   const fetchUserProfile = async () => {
     try {
       const token = localStorage.getItem("token")
-      const response = await fetch("https://vuthserver.tailf87741.ts.net/api/user-profiles/", {
+      const response = await fetch("https://heanghomelab.taila69fe5.ts.net/api/user-profiles/", {
         headers: { Authorization: `Token ${token}` },
       })
       if (response.ok) {

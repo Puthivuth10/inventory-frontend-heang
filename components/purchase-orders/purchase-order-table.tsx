@@ -94,7 +94,7 @@ export function PurchaseOrderTable() {
 
     try {
       const token = localStorage.getItem("token")
-      const response = await fetch(`https://vuthserver.tailf87741.ts.net/api/invoices/${invoiceId}/check_payment/`, {
+      const response = await fetch(`https://heanghomelab.taila69fe5.ts.net/api/invoices/${invoiceId}/check_payment/`, {
         method: "POST",
         headers: {
           Authorization: `Token ${token}`,
@@ -132,7 +132,7 @@ export function PurchaseOrderTable() {
 
     try {
       const token = localStorage.getItem("token")
-      const response = await fetch(`https://vuthserver.tailf87741.ts.net/api/invoices/${invoice.invoiceId}/`, {
+      const response = await fetch(`https://heanghomelab.taila69fe5.ts.net/api/invoices/${invoice.invoiceId}/`, {
         method: "PATCH",
         headers: {
           Authorization: `Token ${token}`,
@@ -159,7 +159,7 @@ export function PurchaseOrderTable() {
 
     try {
       const token = localStorage.getItem("token")
-      const response = await fetch(`https://vuthserver.tailf87741.ts.net/api/invoices/${invoiceId}/`, {
+      const response = await fetch(`https://heanghomelab.taila69fe5.ts.net/api/invoices/${invoiceId}/`, {
         method: "DELETE",
         headers: {
           Authorization: `Token ${token}`,

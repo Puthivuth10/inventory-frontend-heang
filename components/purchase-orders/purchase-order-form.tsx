@@ -118,7 +118,7 @@ export function PurchaseOrderForm({ invoice, onSuccess, onCancel }: PurchaseOrde
       const token = localStorage.getItem("token")
       
       // Fetch customers
-      const customersRes = await fetch("https://vuthserver.tailf87741.ts.net/api/customers/", {
+      const customersRes = await fetch("https://heanghomelab.taila69fe5.ts.net/api/customers/", {
         headers: { Authorization: `Token ${token}` },
       })
       if (customersRes.ok) {
@@ -126,7 +126,7 @@ export function PurchaseOrderForm({ invoice, onSuccess, onCancel }: PurchaseOrde
       }
 
       // Fetch products
-      const productsRes = await fetch("https://vuthserver.tailf87741.ts.net/api/products/", {
+      const productsRes = await fetch("https://heanghomelab.taila69fe5.ts.net/api/products/", {
         headers: { Authorization: `Token ${token}` },
       })
       if (productsRes.ok) {
@@ -200,7 +200,7 @@ export function PurchaseOrderForm({ invoice, onSuccess, onCancel }: PurchaseOrde
 
     try {
       const token = localStorage.getItem("token")
-      const response = await fetch("https://vuthserver.tailf87741.ts.net/api/customers/", {
+      const response = await fetch("https://heanghomelab.taila69fe5.ts.net/api/customers/", {
         method: "POST",
         headers: {
           Authorization: `Token ${token}`,
@@ -278,7 +278,7 @@ export function PurchaseOrderForm({ invoice, onSuccess, onCancel }: PurchaseOrde
       let response
       if (invoice) {
         // Update existing invoice
-        response = await fetch(`https://vuthserver.tailf87741.ts.net/api/invoices/${invoice.invoiceId}/`, {
+        response = await fetch(`https://heanghomelab.taila69fe5.ts.net/api/invoices/${invoice.invoiceId}/`, {
           method: "PUT",
           headers: {
             Authorization: `Token ${token}`,
@@ -288,7 +288,7 @@ export function PurchaseOrderForm({ invoice, onSuccess, onCancel }: PurchaseOrde
         })
       } else {
         // Create new invoice
-        response = await fetch("https://vuthserver.tailf87741.ts.net/api/invoices/", {
+        response = await fetch("https://heanghomelab.taila69fe5.ts.net/api/invoices/", {
           method: "POST",
           headers: {
             Authorization: `Token ${token}`,
